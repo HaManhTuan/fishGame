@@ -122,3 +122,10 @@ The status table is updated in place (one row per phase). **Entries are append-o
 - **Skill:** `write-plan`, `risk-assess`, `to-tickets`, `artifact-review` (round 5, scope plan)
 - **Outcome:** DESIGN approved, ADRs accepted. PLAN S1–S22 (M0–M3) and TICKETS T1–T22 written, lint ok. plan-reviewer: 7 blocker, 11 major, 8 minor (R142–R167) fixed; confirmation: 2 blocker, 11 major, 11 minor (R168–R190), 21 fixed, 2 minor open. Hardware question pending. Awaiting user approval of PLAN + TICKETS.
 - **Artifacts:** `artifacts/plans/fishing-web.md`, `artifacts/tickets/fishing-web.md`, `artifacts/reviews/fishing-web-spec-review.md`, `artifacts/designs/fishing-web.md`, `docs/adr/0001-…`, `0002-…`, `0003-…`
+
+### 2026-12-15T10:45:00+07:00 — push to GitHub + handoff
+
+- **Entry command:** user request (push toàn bộ lên `HaManhTuan/fishGame` cho dev khác), then `/wf:handoff`
+- **Skill:** `handoff`, `run-log`
+- **Outcome:** README with wf plugin setup; `.gitignore` tracks prototype HTML and `artifacts/.wf/current`; pushed `main` @ `f6b0841`. Handoff rewritten (next: user approval of PLAN + TICKETS and PQ7, then `wf:implement` T2). No code; nothing verified.
+- **Artifacts:** `README.md`, `.gitignore`, `artifacts/handoffs/fishing-web.md`
