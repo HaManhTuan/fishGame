@@ -23,13 +23,19 @@ Mọi việc đi theo plugin Claude Code `wf` (marketplace [`HaManhTuan/wfendtoe
 
 ### Cài đặt (lần đầu)
 
-1. Cài [Claude Code](https://docs.claude.com/en/docs/claude-code).
-2. Clone repo và mở Claude Code ở thư mục gốc. File `.claude/settings.json` đã khai báo marketplace và bật `wf@wfendtoend`, nên Claude Code sẽ hỏi cài plugin. Nếu không thấy hỏi, chạy:
+Plugin `wf` **không nằm trong repo này**: nó được cài riêng từ repo public `HaManhTuan/wfendtoend`. Chưa cài thì sẽ không có lệnh `/wf:…` nào.
+
+1. Cài [Claude Code](https://docs.claude.com/en/docs/claude-code) (cần lệnh `claude` trong terminal, kể cả khi dùng bản VS Code).
+2. Clone repo, rồi ở thư mục gốc chạy:
+   ```bash
+   ./scripts/setup-wf.sh
+   ```
+   Script thêm marketplace `wfendtoend` và cài `wf@wfendtoend`. Cách tay, gõ trong Claude Code:
    ```
    /plugin marketplace add HaManhTuan/wfendtoend
    /plugin install wf@wfendtoend
    ```
-3. Chạy `/wf:status` để xem task hiện tại (`fishing-web`, đặt trong `artifacts/.wf/current`) và bước tiếp theo.
+3. Khởi động lại Claude Code (thoát CLI, hoặc Reload Window trong VS Code), mở repo, chạy `/wf:status` để xem task hiện tại (`fishing-web`, đặt trong `artifacts/.wf/current`) và bước tiếp theo.
 4. Skill dự án (`frontend-design`, `find-skills`) đã nằm trong `.claude/skills/`. Mọi phần giao diện phải dùng skill `frontend-design` (điều kiện khi duyệt SPEC).
 
 ### Làm tiếp từ đâu

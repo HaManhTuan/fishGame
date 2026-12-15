@@ -129,3 +129,10 @@ The status table is updated in place (one row per phase). **Entries are append-o
 - **Skill:** `handoff`, `run-log`
 - **Outcome:** README with wf plugin setup; `.gitignore` tracks prototype HTML and `artifacts/.wf/current`; pushed `main` @ `f6b0841`. Handoff rewritten (next: user approval of PLAN + TICKETS and PQ7, then `wf:implement` T2). No code; nothing verified.
 - **Artifacts:** `README.md`, `.gitignore`, `artifacts/handoffs/fishing-web.md`
+
+### 2026-12-15T11:10:00+07:00 — tooling: wf plugin setup for other developers
+
+- **Entry command:** user report ("Dev khác không có command wf")
+- **Skill:** `run-log`
+- **Outcome:** Cause: the wf plugin is installed per machine from the public marketplace `HaManhTuan/wfendtoend`, not stored in this repo; the trust prompt from `.claude/settings.json` does not appear in every client. Added `scripts/setup-wf.sh` (marketplace add/update + `claude plugin install wf@wfendtoend --scope user -y`), ran it here (exit 0), README install section rewritten. Not a pipeline phase.
+- **Artifacts:** `scripts/setup-wf.sh`, `README.md`
